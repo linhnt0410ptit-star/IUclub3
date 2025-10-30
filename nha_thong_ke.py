@@ -1,0 +1,6 @@
+n = int(input())
+so = list(map(int, input().split()))
+so.remove(max(so))
+so.remove(min(so))
+total = sum(so) / len(so)
+print(total)
